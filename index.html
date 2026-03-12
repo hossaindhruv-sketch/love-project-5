@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anisha ❤️ Our First “One-Month Anniversary”</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg0:#070A12;
+      --bg1:#0A0F22;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.085);
+      --stroke: rgba(255,255,255,.10);
+      --text: rgba(255,255,255,.88);
+      --muted: rgba(255,255,255,.70);
+      --muted2: rgba(255,255,255,.55);
+      --pink:#ff4fd8;
+      --rose:#ff5a7a;
+      --violet:#7c5cff;
+      --cyan:#3bf0ff;
+      --gold:#ffd27a;
+      --shadow: 0 18px 60px rgba(0,0,0,.55);
+      --shadow2: 0 10px 25px rgba(0,0,0,.45);
+      --radius: 22px;
+    }
+    html, body{
+      height:100%;
+      background: radial-gradient(1200px 800px at 15% 10%, rgba(124,92,255,.25), transparent 60%),
+                  radial-gradient(900px 700px at 75% 20%, rgba(255,79,216,.20), transparent 60%),
+                  radial-gradient(900px 700px at 80% 85%, rgba(59,240,255,.12), transparent 55%),
+                  linear-gradient(180deg, var(--bg0), var(--bg1));
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      overflow-x:hidden;
+    }
+    .serif{ font-family: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; }
+    .glass{
+      background: linear-gradient(180deg, rgba(255,255,255,.075), rgba(255,255,255,.045));
+      border: 1px solid var(--stroke);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-soft{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.035));
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: var(--shadow2);
+      border-radius: calc(var(--radius) - 4px);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .shine{
+      position: relative;
+      overflow: hidden;
+    }
+    .shine:before{
+      content:"";
+      position:absolute;
+      inset:-200px -200px auto auto;
+      width: 380px; height: 380px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.12), rgba(255,255,255,0) 62%);
+      transform: rotate(18deg);
+      pointer-events:none;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:.55rem;
+      border-radius: 999px;
+      padding: .9rem 1.05rem;
+      border: 1px solid rgba(255,255,255,.16);
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease;
+      user-select:none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn:hover{ transform: translateY(-1px); box-shadow: 0 14px 38px rgba(0,0,0,.45); border-color: rgba(255,255,255,.26); }
+    .btn:active{ transform: translateY(0px) scale(.99); }
+    .btn-primary{
+      border-color: rgba(255,79,216,.30);
+      background: linear-gradient(135deg, rgba(255,79,216,.30), rgba(124,92,255,.25), rgba(59,240,255,.14));
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:.45rem;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      padding:.45rem .75rem;
+      border-radius: 999px;
+      color: rgba(255,255,255,.78);
+      font-size: .85rem;
+    }
+    .divider{
+      height:1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);
+    }
+    .gradient-text{
+      background: linear-gradient(90deg, rgba(255,79,216,1), rgba(124,92,255,1), rgba(59,240,255,1));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .subtle{
+      color: var(--muted);
+    }
+    .muted2{ color: var(--muted2); }
+    .kpi{
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      padding: 14px 14px;
+    }
+    .kpi .n{
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 1.25rem;
+    }
+    .kpi .l{
+      font-size: .82rem;
+      color: rgba(255,255,255,.62);
+      margin-top: 2px;
+    }
+    .photo{
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.12);
+      overflow: hidden;
+      background: rgba(255,255,255,.04);
+      position: relative;
+    }
+    .photo img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      display:block;
+      filter: saturate(1.05) contrast(1.02);
+      transform: scale(1.01);
+      transition: transform .35s ease, filter .35s ease;
+    }
+    .photo:hover img{ transform: scale(1.06); filter: saturate(1.15) contrast(1.05); }
+    .photo:after{
+      content:"";
+      position:absolute; inset:0;
+      background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.12));
+      pointer-events:none;
+    }
+    .marquee{
+      display:flex;
+      gap: 18px;
+      overflow:hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      user-select:none;
+    }
+    .marquee .track{
+      display:flex;
+      gap: 18px;
+      padding: 8px 0;
+      animation: scroll 22s linear infinite;
+      will-change: transform;
+    }
+    @keyframes scroll{
+      from{ transform: translateX(0); }
+      to{ transform: translateX(-50%); }
+    }
+    .cursor{
+      display:inline-block;
+      width: 10px;
+      height: 1.25em;
+      transform: translateY(2px);
+      background: rgba(255,255,255,.75);
+      margin-left: 3px;
+      animation: blink 1s steps(1) infinite;
+      border-radius: 2px;
+    }
+    @keyframes blink{ 50%{ opacity:0; } }
+
+    .toast{
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 18px;
+      width: min(560px, calc(100% - 24px));
+      z-index: 70;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s ease, transform .25s ease;
+    }
+    .toast.show{
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(-6px);
+    }
+
+    #heartsCanvas{
+      position: fixed;
+      inset: 0;
+      z-index: 5;
+      pointer-events:none;
+      opacity: .95;
+    }
+
+    .content{
+      position: relative;
+      z-index: 10;
+    }
+
+    .navblur{
+      background: rgba(8,10,18,.55);
+      border-bottom: 1px solid rgba(255,255,255,.10);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .section{
+      scroll-margin-top: 90px;
+    }
+
+    .input{
+      width:100%;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.90);
+      padding: 12px 12px;
+      outline: none;
+      transition: border-color .18s ease, background .18s ease;
+    }
+    .input:focus{
+      border-color: rgba(255,79,216,.42);
+      background: rgba(255,255,255,.08);
+    }
+
+    .reduce-motion *{
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+
+    @media (max-width: 640px){
+      .marquee .track{ animation-duration: 28s; }
+    }
+  </style>
+</head>
+
+<body>
+  <canvas id="heartsCanvas"></canvas>
+
+  <div class="content">
+    <!-- NAV -->
+    <header class="navblur fixed top-0 inset-x-0 z-50">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+        <a href="#top" class="flex items-center gap-2 min-w-0">
+          <div class="w-9 h-9 rounded-2xl glass-soft grid place-items-center border border-white/10">
+            <span class="serif text-lg">A</span>
+          </div>
+          <div class="min-w-0">
+            <div class="text-sm font-semibold leading-tight truncate">Anisha</div>
+            <div class="text-xs muted2 leading-tight truncate">From Dhruv • Our first “one-month anniversary”</div>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <button id="musicBtn" class="btn text-sm" type="button" aria-pressed="false" title="Play / Pause">
+            <span id="musicIcon" aria-hidden="true">♪</span>
+            <span class="hidden sm:inline">Music</span>
+          </button>
+          <button id="confettiBtn" class="btn btn-primary text-sm" type="button">
+            <span aria-hidden="true">❤</span>
+            <span class="hidden sm:inline">Tap for love</span>
+            <span class="sm:hidden">Love</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main id="top" class="pt-24">
+      <section class="max-w-6xl mx-auto px-4">
+        <div class="glass shine p-6 md:p-10">
+          <div class="flex flex-col lg:flex-row gap-8 items-start">
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-4">
+                <span class="badge">
+                  <span aria-hidden="true">✦</span>
+                  <span>Made by me, for you</span>
+                </span>
+                <span class="badge">
+                  <span aria-hidden="true">📍</span>
+                  <span>Long distance, real feelings</span>
+                </span>
+                <span class="badge">
+                  <span aria-hidden="true">🗓</span>
+                  <span id="todayLabel">Today</span>
+                </span>
+              </div>
+
+              <h1 class="serif text-4xl md:text-6xl leading-[1.05] tracking-tight">
+                Hey <span class="gradient-text">Anisha</span>,
+                <br class="hidden sm:block" />
+                happy first “one-month anniversary”.
+              </h1>
+
+              <p class="mt-5 text-base md:text-lg subtle leading-relaxed max-w-2xl">
+                I know it sounds funny (one month… but also an anniversary), but that’s exactly what I love about us.
+                Even with miles between us, you still became my favorite part of every day.
+                So I made you this little website—simple, honest, and full of you.
+              </p>
+
+              <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-3 max-w-2xl">
+                <div class="kpi">
+                  <div class="n" id="daysTogether">—</div>
+                  <div class="l">days since “us”</div>
+                </div>
+                <div class="kpi">
+                  <div class="n" id="hoursTogether">—</div>
+                  <div class="l">hours and counting</div>
+                </div>
+                <div class="kpi">
+                  <div class="n" id="nextMilestone">—</div>
+                  <div class="l">to next milestone</div>
+                </div>
+                <div class="kpi">
+                  <div class="n" id="loveLevel">∞</div>
+                  <div class="l">my love level</div>
+                </div>
+              </div>
+
+              <div class="mt-6 flex flex-wrap gap-2">
+                <a class="btn btn-primary" href="#letter">
+                  <span aria-hidden="true">💌</span>
+                  <span>Read my letter</span>
+                </a>
+                <a class="btn" href="#memories">
+                  <span aria-hidden="true">📷</span>
+                  <span>Your gallery</span>
+                </a>
+                <a class="btn" href="#notes">
+                  <span aria-hidden="true">📝</span>
+                  <span>Leave a note</span>
+                </a>
+              </div>
+
+              <div class="mt-7 divider"></div>
+
+              <div class="mt-5">
+                <div class="text-sm muted2">A line that keeps repeating in my head:</div>
+                <div class="mt-2 text-lg md:text-xl serif">
+                  “If distance is the test, then you’re the reason I’ll pass it.”
+                </div>
+              </div>
+            </div>
+
+            <div class="w-full lg:w-[420px]">
+              <div class="glass-soft p-4">
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    <div class="text-sm muted2">A tiny promise</div>
+                    <div class="text-lg font-semibold">I’ll keep choosing you.</div>
+                  </div>
+                  <div class="w-11 h-11 rounded-2xl glass-soft grid place-items-center border border-white/10">
+                    <span aria-hidden="true">♡</span>
+                  </div>
+                </div>
+
+                <div class="mt-4 photo aspect-[4/5]">
+                  <img
+                    src="https://i.postimg.cc/gj6sKvqz/625775044-17847377439681363-5427726186270052818-n.jpg"
+                    alt="Anisha photo"
+                    loading="lazy"
+                    onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop stop-color=%22%23ff4fd8%22 stop-opacity=%220.35%22/><stop offset=%221%22 stop-color=%22%237c5cff%22 stop-opacity=%220.30%22/></linearGradient></defs><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23070A12%22/><rect x=%2240%22 y=%2240%22 width=%22520%22 height=%22670%22 rx=%2230%22 fill=%22url(%23g)%22 stroke=%22rgba(255,255,255,0.18)%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22rgba(255,255,255,0.80)%22 font-family=%22Inter, Arial%22 font-size=%2222%22>Image loading…</text><text x=%2250%25%22 y=%2254%25%22 text-anchor=%22middle%22 fill=%22rgba(255,255,255,0.55)%22 font-family=%22Inter, Arial%22 font-size=%2214%22>But she is still the prettiest.</text></svg>';"
+                  />
+                </div>
+
+                <div class="mt-4">
+                  <div class="text-sm muted2">Quick little checklist</div>
+                  <ul class="mt-2 space-y-2 text-sm">
+                    <li class="flex items-start gap-2">
+                      <span class="mt-[2px] inline-block w-5 h-5 rounded-full bg-white/10 border border-white/10 grid place-items-center">✓</span>
+                      <span>Smile when I see your name</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-[2px] inline-block w-5 h-5 rounded-full bg-white/10 border border-white/10 grid place-items-center">✓</span>
+                      <span>Miss you even when you just left</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-[2px] inline-block w-5 h-5 rounded-full bg-white/10 border border-white/10 grid place-items-center">✓</span>
+                      <span>Plan a future that includes you</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="mt-4 flex gap-2">
+                  <button id="copyLineBtn" class="btn w-full text-sm" type="button">
+                    <span aria-hidden="true">⎘</span>
+                    <span>Copy a sweet line</span>
+                  </button>
+                  <button id="reduceMotionBtn" class="btn w-full text-sm" type="button" aria-pressed="false">
+                    <span aria-hidden="true">⟲</span>
+                    <span>Reduce motion</span>
+                  </button>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="max-w-6xl mx-auto px-4 mt-8">
+        <div class="glass-soft p-4">
+          <div class="marquee">
+            <div class="track" aria-hidden="true" id="marqueeTrack">
+              <span class="badge">Anisha from Dhruv</span>
+              <span class="badge">Distance can’t compete with us</span>
+              <span class="badge">One month, a thousand feelings</span>
+              <span class="badge">You’re my calm & my chaos</span>
+              <span class="badge">I’m proud of you</span>
+              <span class="badge">I’m here, always</span>
+
+              <span class="badge">Anisha from Dhruv</span>
+              <span class="badge">Distance can’t compete with us</span>
+              <span class="badge">One month, a thousand feelings</span>
+              <span class="badge">You’re my calm & my chaos</span>
+              <span class="badge">I’m proud of you</span>
+              <span class="badge">I’m here, always</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LETTER -->
+      <section id="letter" class="section max-w-6xl mx-auto px-4 mt-10">
+        <div class="glass p-6 md:p-10">
+          <div class="flex items-start justify-between gap-4 flex-wrap">
+            <div>
+              <h2 class="serif text-3xl md:text-4xl tracking-tight">A letter for you</h2>
+              <p class="mt-2 subtle max-w-2xl">
+                I’m not a perfect writer, but I’m a real one. So this is me, saying it the way I actually feel it.
+              </p>
+            </div>
+            <button id="retypeBtn" class="btn text-sm" type="button">
+              <span aria-hidden="true">⌨</span>
+              <span>Replay</span>
+            </button>
+          </div>
+
+          <div class="mt-6 glass-soft p-5 md:p-7">
+            <div class="text-sm muted2">From: Dhruv</div>
+            <div class="text-sm muted2">To: Anisha</div>
+            <div class="divider my-4"></div>
+
+            <div class="text-base md:text-lg leading-relaxed">
+              <span id="typedLetter"></span><span class="cursor" id="cursor"></span>
+            </div>
+
+            <div class="divider my-5"></div>
+
+            <div class="flex flex-wrap gap-2">
+              <button id="saveBtn" class="btn btn-primary text-sm" type="button">
+                <span aria-hidden="true">⬇</span>
+                <span>Save as a note</span>
+              </button>
+              <button id="surpriseBtn" class="btn text-sm" type="button">
+                <span aria-hidden="true">✨</span>
+                <span>Small surprise</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MEMORIES / GALLERY -->
+      <section id="memories" class="section max-w-6xl mx-auto px-4 mt-10">
+        <div class="glass p-6 md:p-10">
+          <div class="flex items-end justify-between gap-4 flex-wrap">
+            <div>
+              <h2 class="serif text-3xl md:text-4xl tracking-tight">Your gallery</h2>
+              <p class="mt-2 subtle max-w-2xl">
+                We don’t have photos together yet—because it’s long distance for now—but I still wanted a place where your smile can live.
+              </p>
+            </div>
+            <div class="flex gap-2">
+              <button id="shuffleBtn" class="btn text-sm" type="button">
+                <span aria-hidden="true">⟲</span>
+                <span>Shuffle</span>
+              </button>
+              <button id="focusBtn" class="btn text-sm" type="button">
+                <span aria-hidden="true">⤢</span>
+                <span>Focus</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-6 grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4" id="gallery">
+            <figure class="photo aspect-[4/5]">
+              <img src="https://i.postimg.cc/gj6sKvqz/625775044-17847377439681363-5427726186270052818-n.jpg" alt="Anisha photo 1" loading="lazy" />
+            </figure>
+            <figure class="photo aspect-[4/5]">
+              <img src="https://i.postimg.cc/brBqjHkj/627784145-2092259921535254-4189405098133701058-n.webp" alt="Anisha photo 2" loading="lazy" />
+            </figure>
+            <figure class="photo aspect-[4/5]">
+              <img src="https://i.postimg.cc/9Fsc8bcd/598809730-1939976903600576-6815420305602774690-n.jpg" alt="Anisha photo 3" loading="lazy" />
+            </figure>
+            <figure class="photo aspect-[4/5]">
+              <img src="https://i.postimg.cc/GpPnJhFN/Whats-App-Image-2026-02-19-at-10-30-57-PM.jpg" alt="Anisha photo 4" loading="lazy" />
+            </figure>
+            <figure class="photo aspect-[4/5]">
+              <img src="https://i.postimg.cc/GpPnJhFN/Whats-App-Image-2026-02-19-at-10-30-57-PM.jpg" alt="Anisha photo 5" loading="lazy" />
+            </figure>
+            <figure class="photo aspect-[4/5]">
+              <img src="https://i.postimg.cc/gjQ7bfy4/Whats-App-Image-2026-02-319-at-10-30-57-PM.jpg" alt="Anisha photo 6" loading="lazy" />
+            </figure>
+          </div>
+
+          <div class="mt-5 text-sm muted2">
+            Tip: tap any photo to view it bigger.
+          </div>
+        </div>
+      </section>
+
+      <!-- NOTES -->
+      <section id="notes" class="section max-w-6xl mx-auto px-4 mt-10">
+        <div class="glass p-6 md:p-10">
+          <div class="flex items-end justify-between gap-4 flex-wrap">
+            <div>
+              <h2 class="serif text-3xl md:text-4xl tracking-tight">A tiny place for your words</h2>
+              <p class="mt-2 subtle max-w-2xl">
+                If you ever feel like writing something back—one line, one paragraph, anything—save it here. (It stays on this device.)
+              </p>
+            </div>
+            <button id="clearNotesBtn" class="btn text-sm" type="button">
+              <span aria-hidden="true">⌫</span>
+              <span>Clear</span>
+            </button>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 lg:grid-cols-5 gap-4">
+            <div class="lg:col-span-2 glass-soft p-5">
+              <label class="text-sm muted2" for="noteTitle">Title</label>
+              <input id="noteTitle" class="input mt-2" placeholder="Example: Today I felt…" />
+
+              <label class="text-sm muted2 mt-4 block" for="noteBody">Message</label>
+              <textarea id="noteBody" class="input mt-2" rows="7" placeholder="Write whatever you want…"></textarea>
+
+              <div class="mt-4 flex gap-2">
+                <button id="addNoteBtn" class="btn btn-primary w-full text-sm" type="button">
+                  <span aria-hidden="true">＋</span>
+                  <span>Save note</span>
+                </button>
+                <button id="fillSweetBtn" class="btn w-full text-sm" type="button">
+                  <span aria-hidden="true">✎</span>
+                  <span>Give me words</span>
+                </button>
+              </div>
+
+              <div class="mt-4 text-xs muted2 leading-relaxed">
+                P.S. I made this to feel closer to you, not to be perfect. So if you smile even a little… it worked.
+              </div>
+            </div>
+
+            <div class="lg:col-span-3 glass-soft p-5">
+              <div class="flex items-center justify-between gap-3 flex-wrap">
+                <div>
+                  <div class="text-sm muted2">Saved notes</div>
+                  <div class="text-lg font-semibold" id="notesCount">0 notes</div>
+                </div>
+                <button id="exportBtn" class="btn text-sm" type="button">
+                  <span aria-hidden="true">⤓</span>
+                  <span>Export</span>
+                </button>
+              </div>
+
+              <div class="divider my-4"></div>
+
+              <div id="notesList" class="space-y-3"></div>
+              <div id="notesEmpty" class="text-sm muted2">No notes yet. Your first one will look adorable here.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="max-w-6xl mx-auto px-4 mt-10 mb-10">
+        <div class="glass-soft p-6 md:p-8">
+          <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div class="min-w-0">
+              <div class="serif text-2xl">Anisha ♡ Dhruv</div>
+              <div class="mt-1 text-sm muted2 max-w-2xl">
+                This is only the first chapter. One day the distance will be a story we laugh about.
+                Until then—good morning, good night, and all the “I miss you” in between.
+              </div>
+            </div>
+            <div class="flex gap-2">
+              <button id="scrollTopBtn" class="btn text-sm" type="button">
+                <span aria-hidden="true">↑</span>
+                <span>Top</span>
+              </button>
+              <button id="finalLoveBtn" class="btn btn-primary text-sm" type="button">
+                <span aria-hidden="true">❤</span>
+                <span>One more</span>
+              </button>
+            </div>
+          </div>
+          <div class="divider my-5"></div>
+          <div class="text-xs muted2">
+            Made with love, on purpose. (And yes, I overthought every word.)
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="fixed inset-0 z-[80] hidden">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="absolute inset-0 grid place-items-center p-4">
+      <div class="glass-soft p-3 w-full max-w-3xl">
+        <div class="flex items-center justify-between gap-2 px-2 pb-2">
+          <div class="text-sm muted2">Anisha</div>
+          <button id="closeLightbox" class="btn text-sm" type="button">
+            <span aria-hidden="true">✕</span>
+            <span>Close</span>
+          </button>
+        </div>
+        <div class="photo aspect-[4/5] md:aspect-[16/10]">
+          <img id="lightboxImg" src="" alt="Selected photo" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast">
+    <div class="glass-soft p-4 flex items-start justify-between gap-3">
+      <div class="min-w-0">
+        <div class="text-sm font-semibold" id="toastTitle">Done</div>
+        <div class="text-sm muted2 mt-0.5" id="toastMsg">—</div>
+      </div>
+      <button id="toastClose" class="btn text-sm" type="button">OK</button>
+    </div>
+  </div>
+
+  <script>
+    // ---------- Helpers ----------
+    const $ = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+
+    function toast(title, msg){
+      const t = $("#toast");
+      $("#toastTitle").textContent = title;
+      $("#toastMsg").textContent = msg;
+      t.classList.add("show");
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => t.classList.remove("show"), 3200);
+    }
+    $("#toastClose").addEventListener("click", ()=> $("#toast").classList.remove("show"));
+
+    // ---------- Date / Counters ----------
+    const now = new Date();
+    const fmt = new Intl.DateTimeFormat(undefined, { weekday:"short", year:"numeric", month:"short", day:"numeric" });
+    $("#todayLabel").textContent = fmt.format(now);
+
+    // If you want to change the "start" date, edit this:
+    // Using last 30 days as a sweet default.
+    const startDate = new Date(now.getTime() - 30*24*60*60*1000);
+
+    function updateCounters(){
+      const t = new Date();
+      const diff = Math.max(0, t - startDate);
+      const days = Math.floor(diff / (1000*60*60*24));
+      const hours = Math.floor(diff / (1000*60*60));
+      $("#daysTogether").textContent = days.toLocaleString();
+      $("#hoursTogether").textContent = hours.toLocaleString();
+
+      // Next milestone: 60 days
+      const milestoneDays = 60;
+      const remainingDays = Math.max(0, milestoneDays - days);
+      if(remainingDays === 0){
+        $("#nextMilestone").textContent = "Now";
+      }else{
+        $("#nextMilestone").textContent = remainingDays + "d";
+      }
+    }
+    updateCounters();
+    setInterval(updateCounters, 30000);
+
+    // ---------- Typed letter ----------
+    const letterText = [
+      "Anisha,",
+      "",
+      "I don’t know how one month can feel this big, but it does.",
+      "You walked into my life quietly, and somehow became the loudest good thing in my head.",
+      "",
+      "Even from far away, you make me feel close—like I can breathe easier just by talking to you.",
+      "I love how you have your own world, your own vibe, your own light.",
+      "",
+      "So this is my promise on our first “one-month anniversary”:",
+      "I’ll keep showing up. I’ll keep choosing you. I’ll keep being proud of you.",
+      "And when you miss me, I want you to open this and remember—",
+      "you’re not alone in this distance. I’m here, and I’m yours.",
+      "",
+      "Happy one month, my favorite person.",
+      "— Dhruv"
+    ].join("\n");
+
+    let typing = { i:0, running:false, raf:null, last:0 };
+
+    function startTyping(){
+      const out = $("#typedLetter");
+      const cursor = $("#cursor");
+      typing.i = 0;
+      typing.running = true;
+      out.textContent = "";
+      cursor.style.display = "inline-block";
+
+      const speed = 16; // ms per char (average, with jitter)
+      function step(ts){
+        if(!typing.running) return;
+        if(!typing.last) typing.last = ts;
+        const dt = ts - typing.last;
+
+        if(dt >= speed){
+          const chunk = Math.max(1, Math.floor(dt / speed));
+          const next = letterText.slice(typing.i, typing.i + chunk);
+          out.textContent += next;
+          typing.i += chunk;
+          typing.last = ts;
+
+          // Keep scroll inside letter card if needed
+          // (no-op; content fits nicely)
+        }
+
+        if(typing.i >= letterText.length){
+          typing.running = false;
+          cursor.style.display = "none";
+          return;
+        }
+        typing.raf = requestAnimationFrame(step);
+      }
+      typing.last = 0;
+      typing.raf = requestAnimationFrame(step);
+    }
+    startTyping();
+
+    $("#retypeBtn").addEventListener("click", () => {
+      if(typing.raf) cancelAnimationFrame(typing.raf);
+      typing.running = false;
+      startTyping();
+    });
+
+    // ---------- Copy sweet line ----------
+    $("#copyLineBtn").addEventListener("click", async () => {
+      const line = "If distance is the test, then you’re the reason I’ll pass it. — Dhruv";
+      try{
+        await navigator.clipboard.writeText(line);
+        toast("Copied", "Send it to me (or keep it for later).");
+      }catch{
+        toast("Oops", "Copy didn’t work here, but the line is still true.");
+      }
+    });
+
+    // ---------- Surprise / confetti hearts ----------
+    const canvas = $("#heartsCanvas");
+    const ctx = canvas.getContext("2d", { alpha:true });
+
+    let W=0,H=0, DPR=1;
+    function resize(){
+      DPR = Math.max(1, Math.min(2, window.devicePixelRatio || 1));
+      W = canvas.width = Math.floor(window.innerWidth * DPR);
+      H = canvas.height = Math.floor(window.innerHeight * DPR);
+      canvas.style.width = window.innerWidth + "px";
+      canvas.style.height = window.innerHeight + "px";
+    }
+    window.addEventListener("resize", resize);
+    resize();
+
+    const particles = [];
+    function rand(a,b){ return a + Math.random()*(b-a); }
+    function pick(arr){ return arr[(Math.random()*arr.length)|0]; }
+
+    function heartPath(x,y,s,rot){
+      ctx.save();
+      ctx.translate(x,y);
+      ctx.rotate(rot);
+      ctx.scale(s,s);
+      ctx.beginPath();
+      ctx.moveTo(0, -0.2);
+      ctx.bezierCurveTo(0.35, -0.65, 0.95, -0.15, 0, 0.85);
+      ctx.bezierCurveTo(-0.95, -0.15, -0.35, -0.65, 0, -0.2);
+      ctx.closePath();
+      ctx.restore();
+    }
+
+    function burstHearts(x, y, amount=26){
+      const colors = ["rgba(255,79,216,.95)","rgba(255,90,122,.92)","rgba(124,92,255,.92)","rgba(59,240,255,.85)","rgba(255,210,122,.88)"];
+      for(let i=0;i<amount;i++){
+        const a = rand(0, Math.PI*2);
+        const sp = rand(2.2, 7.6);
+        particles.push({
+          x: x*DPR, y: y*DPR,
+          vx: Math.cos(a)*sp*DPR,
+          vy: Math.sin(a)*sp*DPR - rand(1.2,4.2)*DPR,
+          g: rand(0.06, 0.16)*DPR,
+          life: rand(70, 120),
+          s: rand(8, 16)*DPR,
+          rot: rand(-1.2, 1.2),
+          vr: rand(-0.06, 0.06),
+          color: pick(colors),
+          drag: rand(0.985, 0.995)
+        });
+      }
+    }
+
+    let animating = false;
+    function animate(){
+      if(animating) return;
+      animating = true;
+
+      function frame(){
+        ctx.clearRect(0,0,W,H);
+        for(let i=particles.length-1;i>=0;i--){
+          const p = particles[i];
+          p.vx *= p.drag;
+          p.vy *= p.drag;
+          p.vy += p.g;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vr;
+          p.life -= 1;
+
+          const alpha = Math.max(0, Math.min(1, p.life/90));
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = p.color;
+          heartPath(p.x, p.y, p.s/28, p.rot);
+          ctx.fill();
+
+          if(p.life <= 0 || p.y > H + 80){
+            particles.splice(i,1);
+          }
+        }
+        ctx.globalAlpha = 1;
+
+        if(particles.length){
+          requestAnimationFrame(frame);
+        }else{
+          animating = false;
+          ctx.clearRect(0,0,W,H);
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+
+    function loveTap(){
+      burstHearts(window.innerWidth*0.72, window.innerHeight*0.22, 18);
+      burstHearts(window.innerWidth*0.30, window.innerHeight*0.60, 22);
+      burstHearts(window.innerWidth*0.55, window.innerHeight*0.40, 26);
+      animate();
+      toast("For Anisha", "This is me sending love through the screen.");
+    }
+
+    $("#confettiBtn").addEventListener("click", loveTap);
+    $("#finalLoveBtn").addEventListener("click", loveTap);
+    $("#surpriseBtn").addEventListener("click", () => {
+      const x = rand(0.25, 0.75)*window.innerWidth;
+      const y = rand(0.20, 0.70)*window.innerHeight;
+      burstHearts(x,y,38);
+      animate();
+      toast("Surprise", "You deserve random love, even on normal days.");
+    });
+
+    // Tap anywhere = tiny hearts (subtle)
+    document.addEventListener("pointerdown", (e) => {
+      if(e.target.closest("#lightbox")) return;
+      if(e.target.closest("button,a,input,textarea")) return;
+      burstHearts(e.clientX, e.clientY, 10);
+      animate();
+    }, { passive:true });
+
+    // ---------- Gallery lightbox ----------
+    const lightbox = $("#lightbox");
+    const lightboxImg = $("#lightboxImg");
+    function openLightbox(src){
+      lightboxImg.src = src;
+      lightbox.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+    function closeLightbox(){
+      lightbox.classList.add("hidden");
+      document.body.style.overflow = "";
+      lightboxImg.src = "";
+    }
+    $$("#gallery img").forEach(img => {
+      img.addEventListener("click", () => openLightbox(img.currentSrc || img.src));
+      img.addEventListener("error", () => {
+        img.onerror = null;
+        img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(`
+          <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#ff4fd8" stop-opacity="0.22"/>
+                <stop offset="1" stop-color="#7c5cff" stop-opacity="0.20"/>
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="#070A12"/>
+            <rect x="50" y="50" width="700" height="900" rx="34" fill="url(#g)" stroke="rgba(255,255,255,0.18)"/>
+            <text x="50%" y="48%" text-anchor="middle" fill="rgba(255,255,255,0.80)" font-family="Inter, Arial" font-size="22">This photo didn’t load</text>
+            <text x="50%" y="52%" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="Inter, Arial" font-size="14">Still… she’s perfect.</text>
+          </svg>
+        `);
+      });
+    });
+    $("#closeLightbox").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => { if(e.target === lightbox) closeLightbox(); });
+    lightbox.addEventListener("click", (e) => { if(e.target === lightbox.firstElementChild) closeLightbox(); });
+    document.addEventListener("keydown", (e) => { if(e.key === "Escape" && !lightbox.classList.contains("hidden")) closeLightbox(); });
+
+    // Shuffle gallery
+    $("#shuffleBtn").addEventListener("click", () => {
+      const gal = $("#gallery");
+      const items = Array.from(gal.children);
+      for(let i=items.length-1;i>0;i--){
+        const j = (Math.random()*(i+1))|0;
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+      items.forEach(n => gal.appendChild(n));
+      toast("Shuffled", "Same photos, new vibe.");
+    });
+
+    // Focus mode (simple)
+    let focusMode = false;
+    $("#focusBtn").addEventListener("click", () => {
+      focusMode = !focusMode;
+      document.documentElement.style.scrollBehavior = "smooth";
+      const gal = $("#gallery");
+      if(focusMode){
+        gal.classList.remove("grid-cols-2","lg:grid-cols-3");
+        gal.classList.add("grid-cols-1","md:grid-cols-2");
+        toast("Focus mode", "Bigger photos, softer scroll.");
+      }else{
+        gal.classList.remove("grid-cols-1","md:grid-cols-2");
+        gal.classList.add("grid-cols-2","lg:grid-cols-3");
+        toast("Back", "Gallery view restored.");
+      }
+    });
+
+    // ---------- Notes (localStorage) ----------
+    const LS_KEY = "anisha_notes_v1";
+
+    function loadNotes(){
+      try{
+        return JSON.parse(localStorage.getItem(LS_KEY) || "[]");
+      }catch{
+        return [];
+      }
+    }
+    function saveNotes(notes){
+      localStorage.setItem(LS_KEY, JSON.stringify(notes));
+    }
+    function renderNotes(){
+      const notes = loadNotes();
+      const list = $("#notesList");
+      list.innerHTML = "";
+      $("#notesEmpty").style.display = notes.length ? "none" : "block";
+      $("#notesCount").textContent = notes.length + (notes.length === 1 ? " note" : " notes");
+
+      notes.slice().reverse().forEach((n, idxFromEnd) => {
+        const idx = notes.length - 1 - idxFromEnd;
+        const card = document.createElement("div");
+        card.className = "glass-soft p-4";
+        const date = new Date(n.createdAt);
+        const dateFmt = new Intl.DateTimeFormat(undefined, { year:"numeric", month:"short", day:"numeric", hour:"2-digit", minute:"2-digit" }).format(date);
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <div class="text-sm muted2">${dateFmt}</div>
+              <div class="text-lg font-semibold mt-1 break-words">${escapeHtml(n.title || "Untitled")}</div>
+            </div>
+            <div class="flex gap-2">
+              <button class="btn text-sm" data-act="copy" data-idx="${idx}" type="button">Copy</button>
+              <button class="btn text-sm" data-act="del" data-idx="${idx}" type="button">Delete</button>
+            </div>
+          </div>
+          <div class="divider my-3"></div>
+          <div class="text-sm subtle whitespace-pre-wrap break-words">${escapeHtml(n.body || "")}</div>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    function escapeHtml(s){
+      return String(s)
+        .replaceAll("&","&amp;")
+        .replaceAll("<","&lt;")
+        .replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;")
+        .replaceAll("'","&#039;");
+    }
+
+    $("#addNoteBtn").addEventListener("click", () => {
+      const title = $("#noteTitle").value.trim();
+      const body = $("#noteBody").value.trim();
+      if(!title && !body){
+        toast("Write something", "Even one word is enough.");
+        return;
+      }
+      const notes = loadNotes();
+      notes.push({ title, body, createdAt: Date.now() });
+      saveNotes(notes);
+      $("#noteTitle").value = "";
+      $("#noteBody").value = "";
+      renderNotes();
+      toast("Saved", "It’s here whenever you want it.");
+    });
+
+    $("#notesList").addEventListener("click", async (e) => {
+      const btn = e.target.closest("button[data-act]");
+      if(!btn) return;
+      const act = btn.dataset.act;
+      const idx = Number(btn.dataset.idx);
+      const notes = loadNotes();
+      const note = notes[idx];
+      if(!note) return;
+
+      if(act === "del"){
+        notes.splice(idx,1);
+        saveNotes(notes);
+        renderNotes();
+        toast("Deleted", "Gone, but the feelings aren’t.");
+      }else if(act === "copy"){
+        const text = (note.title ? note.title + "\n\n" : "") + (note.body || "");
+        try{
+          await navigator.clipboard.writeText(text);
+          toast("Copied", "Now you can send it to me.");
+        }catch{
+          toast("Oops", "Copy didn’t work here, but I still want to read it.");
+        }
+      }
+    });
+
+    $("#clearNotesBtn").addEventListener("click", () => {
+      const notes = loadNotes();
+      if(!notes.length){
+        toast("Nothing to clear", "No notes yet.");
+        return;
+      }
+      if(confirm("Clear all notes saved on this device?")){
+        localStorage.removeItem(LS_KEY);
+        renderNotes();
+        toast("Cleared", "Fresh space for new words.");
+      }
+    });
+
+    $("#exportBtn").addEventListener("click", () => {
+      const notes = loadNotes();
+      const payload = {
+        for: "Anisha",
+        from: "Dhruv",
+        exportedAt: new Date().toISOString(),
+        notes
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "anisha-notes.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      toast("Exported", "Downloaded as a file.");
+    });
+
+    $("#fillSweetBtn").addEventListener("click", () => {
+      const options = [
+        { t: "When I miss you", b: "I miss you, but in a soft way—like a song stuck in my head. I hope you’re eating well and smiling today." },
+        { t: "A small confession", b: "Sometimes I re-read our chats. Not because I’m bored… because I like the feeling of you." },
+        { t: "One thing I want", b: "I just want one day where we’re in the same place, doing nothing special, and it still feels like everything." }
+      ];
+      const pick = options[(Math.random()*options.length)|0];
+      $("#noteTitle").value = pick.t;
+      $("#noteBody").value = pick.b;
+      toast("Draft added", "Edit it and make it yours.");
+    });
+
+    // Save letter into notes
+    $("#saveBtn").addEventListener("click", () => {
+      const notes = loadNotes();
+      notes.push({
+        title: "Dhruv’s letter (one-month anniversary)",
+        body: letterText,
+        createdAt: Date.now()
+      });
+      saveNotes(notes);
+      renderNotes();
+      toast("Saved", "Letter saved into notes.");
+    });
+
+    renderNotes();
+
+    // ---------- Music (WebAudio) ----------
+    let audio = { ctx:null, gain:null, playing:false, seqTimer:null, startedAt:0 };
+
+    function ensureAudio(){
+      if(audio.ctx) return;
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      audio.ctx = new Ctx();
+      audio.gain = audio.ctx.createGain();
+      audio.gain.gain.value = 0.00001; // start silent
+      audio.gain.connect(audio.ctx.destination);
+    }
+
+    // Simple “romantic” arpeggio loop (no external files)
+    function playTone(freq, t, dur, type="sine", vol=0.06){
+      const ctx = audio.ctx;
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = type;
+      o.frequency.setValueAtTime(freq, t);
+      g.gain.setValueAtTime(0.00001, t);
+      g.gain.exponentialRampToValueAtTime(vol, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.00001, t + dur);
+      o.connect(g);
+      g.connect(audio.gain);
+      o.start(t);
+      o.stop(t + dur + 0.02);
+    }
+
+    function startMusic(){
+      ensureAudio();
+      const ctx = audio.ctx;
+      ctx.resume?.();
+
+      audio.playing = true;
+      $("#musicBtn").setAttribute("aria-pressed", "true");
+      $("#musicIcon").textContent = "❚❚";
+
+      // fade in
+      const t0 = ctx.currentTime;
+      audio.gain.gain.cancelScheduledValues(t0);
+      audio.gain.gain.setValueAtTime(audio.gain.gain.value, t0);
+      audio.gain.gain.exponentialRampToValueAtTime(0.14, t0 + 0.35);
+
+      // chord-ish arpeggio (C major-ish, dreamy)
+      const scale = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25]; // C D E G A C
+      const pattern = [0, 2, 3, 2, 4, 3, 2, 1];
+      let step = 0;
+
+      clearInterval(audio.seqTimer);
+      audio.seqTimer = setInterval(() => {
+        if(!audio.playing) return;
+        const base = pick(scale);
+        const idx = pattern[step % pattern.length];
+        const f1 = scale[idx % scale.length];
+        const f2 = f1 * 2;
+        const f3 = (scale[(idx+3)%scale.length]) * 1;
+
+        const t = ctx.currentTime + 0.02;
+        playTone(f1, t, 0.18, "sine", 0.040);
+        playTone(f2, t, 0.12, "triangle", 0.020);
+        playTone(f3, t, 0.22, "sine", 0.018);
+
+        step++;
+      }, 260);
+
+      toast("Music", "A tiny vibe, just for us.");
+    }
+
+    function stopMusic(){
+      if(!audio.ctx) return;
+      audio.playing = false;
+      $("#musicBtn").setAttribute("aria-pressed", "false");
+      $("#musicIcon").textContent = "♪";
+      clearInterval(audio.seqTimer);
+
+      const ctx = audio.ctx;
+      const t0 = ctx.currentTime;
+      audio.gain.gain.cancelScheduledValues(t0);
+      audio.gain.gain.setValueAtTime(Math.max(0.00001, audio.gain.gain.value), t0);
+      audio.gain.gain.exponentialRampToValueAtTime(0.00001, t0 + 0.25);
+    }
+
+    $("#musicBtn").addEventListener("click", () => {
+      if(!audio.playing) startMusic();
+      else stopMusic();
+    });
+
+    // ---------- Reduce motion ----------
+    $("#reduceMotionBtn").addEventListener("click", () => {
+      const pressed = $("#reduceMotionBtn").getAttribute("aria-pressed") === "true";
+      const next = !pressed;
+      $("#reduceMotionBtn").setAttribute("aria-pressed", String(next));
+      document.body.classList.toggle("reduce-motion", next);
+      toast("Motion", next ? "Reduced motion enabled." : "Animations enabled.");
+    });
+
+    // ---------- Scroll top ----------
+    $("#scrollTopBtn").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    // ---------- Make marquee pause on hover (desktop) ----------
+    const track = $("#marqueeTrack");
+    track.addEventListener("mouseenter", () => track.style.animationPlayState = "paused");
+    track.addEventListener("mouseleave", () => track.style.animationPlayState = "running");
+
+    // ---------- Start with a gentle burst after load ----------
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        burstHearts(window.innerWidth*0.52, window.innerHeight*0.20, 16);
+        animate();
+      }, 650);
+    });
+  </script>
+</body>
+</html>
